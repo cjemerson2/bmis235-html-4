@@ -35,6 +35,11 @@ img {
     margin: 20px auto;
 }
 
+.photo-full {
+    aspect-ratio: auto;
+    object-fit: contain;
+}
+
 /* the menu at the top of every page */
 nav {
     background-color: B9D175;
